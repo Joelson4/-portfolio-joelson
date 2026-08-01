@@ -1,9 +1,7 @@
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  base: "/portfolio-joelson/",
-
-  root: ".",
+  base: "/-portfolio-joelson/",
 
   server: {
     port: 5173,
