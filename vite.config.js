@@ -1,13 +1,17 @@
-import { defineConfig } from 'vite';
+import { defineConfig } from "vite";
 
 export default defineConfig({
-  root: '.',
+  base: "/portfolio-joelson/",
+
+  root: ".",
+
   server: {
     port: 5173,
     host: true,
-    open: false
+    open: false,
   },
+
   build: {
-    outDir: 'dist'
-  }
+    outDir: "dist",
+  },
 });
