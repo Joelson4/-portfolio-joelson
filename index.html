@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joelson Frédéric RAFANOMEZANTSOA – Développeur Web Junior</title>
+  <meta name="description" content="Portfolio de Joelson Frédéric RAFANOMEZANTSOA, Développeur Web Junior." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Icônes via CDN open-source (Boxicons) -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header id="header">
+    <nav class="navbar container">
+      <a href="#accueil" class="nav-logo">JF<span>.</span></a>
+
+      <!-- Bouton hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#accueil"    class="nav-link active">Accueil</a></li>
+        <li><a href="#apropos"   class="nav-link">À propos</a></li>
+        <li><a href="#competences" class="nav-link">Compétences</a></li>
+        <li><a href="#projets"   class="nav-link">Projets</a></li>
+        <li><a href="#formation" class="nav-link">Formation</a></li>
+        <li><a href="#qualites"  class="nav-link">Qualités</a></li>
+        <li><a href="#contact"   class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Bouton mode sombre/clair -->
+      <button class="theme-toggle" id="theme-toggle" aria-label="Changer le thème">
+        <i class='bx bx-moon' id="theme-icon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ========== SECTION 1 : ACCUEIL ========== -->
+  <section id="accueil" class="hero">
+    <div class="hero-content container fade-in visivle">
+      <div class="hero-image">
+        <!-- REMPLACER : mettez votre photo dans images/profil.jpg -->
+        <img src="images/WhatsApp_Image_2026-02-28_at_21.15.40.jpeg" alt="Photo de Joelson Frédéric RAFANOMEZANTSOA" />
+      </div>
+      <div class="hero-text">
+        <p class="hero-greeting">Bonjour, je suis</p>
+        <h1 class="hero-name">Joelson Frédéric<br /><span>RAFANOMEZANTSOA</span></h1>
+        <h2 class="hero-title">
+          <span class="typed-text" id="typed-text"></span><span class="cursor">|</span>
+        </h2>
+        <p class="hero-desc">
+          Étudiant en Licence Professionnelle Informatique à l'ENI, passionné par le développement
+          logiciel et la conception d'applications. À la recherche d'un stage pour mettre en pratique
+          mes compétences techniques.
+        </p>
+        <div class="hero-btns">
+          <a href="#projets" class="btn btn-primary">
+            <i class='bx bx-code-alt'></i> Voir mes projets
+          </a>
+          <!-- REMPLACER : le fichier CV doit être dans documents/CV.pdf -->
+          <a href="/documents/CV_Joelson_RAFANOMEZANTSOA.pdf"  target="_blank"  rel="noopener"  class="btn btn-outline">
+            <i class="bx bx-download"></i> Télécharger mon CV
+          </a>
+        </div>
+        <div class="hero-social">
+          <!-- REMPLACER : ajoutez votre URL LinkedIn complète à la place de # -->
+          <a href="https://www.linkedin.com/in/joelson-fréderic-rafanomezantsoa-53b726426?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link">
+            <i class='bx bxl-linkedin'></i>
+          </a>
+          <a href="https://github.com/Joelson4" target="_blank" rel="noopener" aria-label="GitHub" class="social-link">
+            <i class='bx bxl-github'></i>
+          </a>
+          <a href="mailto:joelsonfred482@gmail.com" aria-label="E-mail" class="social-link">
+            <i class='bx bx-envelope'></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <a href="#apropos"><i class='bx bx-chevron-down'></i></a>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 2 : À PROPOS ========== -->
+  <section id="apropos" class="section">
+    <div class="container">
+      <h2 class="section-title fade-in">À Propos <span>de Moi</span></h2>
+      <div class="about-grid fade-in">
+        <div class="about-image">
+          <!-- REMPLACER : mettez votre photo dans images/profil.jpg -->
+          <img src="images/WhatsApp Image 2026-02-28 at 21.15.40.jpeg" alt="Joelson Frédéric RAFANOMEZANTSOA"
+               onerror="this.src='https://via.placeholder.com/350x400/1e3a5f/ffffff?text=JFR'" />
+          <div class="about-badge">
+            <i class='bx bx-code-curly'></i>
+            <span>Développeur Web Junior</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <h3>Profil</h3>
+          <p>
+            Étudiant en deuxième année de Licence Professionnelle à l'École Nationale d'Informatique (ENI),
+            je suis passionné par le développement logiciel et la conception d'applications. Sérieux,
+            curieux et motivé, j'aspire à mettre en pratique mes connaissances techniques au sein d'une
+            équipe professionnelle dynamique.
+          </p>
+
+          <h3>Objectif professionnel</h3>
+          <p>
+            Je souhaite effectuer un stage afin de renforcer mes compétences en développement, contribuer
+            activement à la réalisation de projets informatiques concrets et acquérir une première
+            expérience professionnelle significative.
+          </p>
+
+          <div class="about-info">
+            <div class="info-item">
+              <i class='bx bx-map-pin'></i>
+              <div>
+                <span class="info-label">Localisation</span>
+                <span class="info-value">Isada – Fianarantsoa, Madagascar</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class='bx bx-calendar-check'></i>
+              <div>
+                <span class="info-label">Disponibilité</span>
+                <span class="info-value">Disponible pour un stage dès maintenant</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class='bx bx-phone'></i>
+              <div>
+                <span class="info-label">Téléphone</span>
+                <span class="info-value">+261 34 30 386 30</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class='bx bx-envelope'></i>
+              <div>
+                <span class="info-label">E-mail</span>
+                <span class="info-value">joelsonfred482@gmail.com</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="/documents/CV_Joelson_RAFANOMEZANTSOA.pdf"  target="_blank" rel="noopener"  class="btn btn-primary">
+            <i class="bx bx-download"></i> Télécharger mon CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 3 : COMPÉTENCES ========== -->
+  <section id="competences" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title fade-in">Mes <span>Compétences</span></h2>
+      <p class="section-subtitle fade-in">Technologies et outils maîtrisés au cours de ma formation</p>
+
+      <div class="skills-grid fade-in">
+
+        <!-- Langages de programmation -->
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <i class='bx bx-code-alt'></i>
+            <h3>Langages de programmation</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">C++</span>
+            <span class="skill-tag">C#</span>
+            <span class="skill-tag">PHP</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Python</span>
+          </div>
+        </div>
+
+        <!-- Bases de données -->
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <i class='bx bx-data'></i>
+            <h3>Bases de données</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">phpMyAdmin</span>
+            <span class="skill-tag">SQLite</span>
+          </div>
+        </div>
+
+        <!-- Outils et environnements -->
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <i class='bx bx-wrench'></i>
+            <h3>Outils &amp; Environnements</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Visual Studio</span>
+            <span class="skill-tag">Qt Creator</span>
+            <span class="skill-tag">XAMPP</span>
+            <span class="skill-tag">GNS3</span>
+          </div>
+        </div>
+
+        <!-- Autres compétences -->
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <i class='bx bx-network-chart'></i>
+            <h3>Autres compétences</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Réseaux informatiques</span>
+            <span class="skill-tag">Conception web</span>
+            <span class="skill-tag">Adressage IPv4</span>
+            <span class="skill-tag">Dépannage réseau</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 4 : PROJETS ========== -->
+  <section id="projets" class="section">
+    <div class="container">
+      <h2 class="section-title fade-in">Mes <span>Projets</span></h2>
+      <p class="section-subtitle fade-in">Projets académiques réalisés au cours de ma formation</p>
+
+      <div class="projects-grid fade-in">
+
+        <!-- Projet 1 -->
+        <article class="project-card">
+          <!-- REMPLACER : ajoutez une capture d'écran dans images/projet1.jpg -->
+          <div class="project-image">
+            <img src="images/projet1.png" alt="Aperçu du premier projet"
+                 onerror="this.src='https://via.placeholder.com/400x220/1e3a5f/ffffff?text=Projet+1'" />
+            <div class="project-overlay">
+              <span class="project-tech-badge">C#</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Gestion des rendez-vous d'un cabinet d'avocats</h3>
+            <p>
+              Conception d'une application de bureau permettant de gérer les rendez-vous, les clients
+              et les informations d'un cabinet d'avocats.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">C#</span>
+              <span class="tech-tag">Desktop</span>
+              <span class="tech-tag">Base de données</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projet 2 -->
+        <article class="project-card">
+          <!-- REMPLACER : ajoutez une capture d'écran dans images/projet2.jpg -->
+          <div class="project-image">
+            <img src="images/projet2.png" alt="Aperçu du deuxième projet"
+                 onerror="this.src='https://via.placeholder.com/400x220/1e3a5f/ffffff?text=Projet+2'" />
+            <div class="project-overlay">
+              <span class="project-tech-badge">PHP</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Gestion des colis d'une coopérative</h3>
+            <p>
+              Application web permettant d'enregistrer, de suivre et de gérer les colis d'une
+              coopérative, ainsi que les informations des expéditeurs, des destinataires et des livraisons.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">PHP</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Web</span>
+              <span class="tech-tag">XAMPP</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projet 3 -->
+        <article class="project-card">
+          <!-- REMPLACER : ajoutez une capture d'écran dans images/projet3.jpg -->
+          <div class="project-image">
+            <img src="images/projet3.png" alt="Aperçu du troisième projet"
+                 onerror="this.src='https://via.placeholder.com/400x220/1e3a5f/ffffff?text=Projet+3'" />
+            <div class="project-overlay">
+              <span class="project-tech-badge">Réseau</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Conception et simulation d'un réseau local sous GNS3</h3>
+            <p>
+              Configuration de routeurs et de commutateurs, élaboration d'un plan d'adressage IPv4,
+              tests de connectivité et dépannage réseau dans un environnement simulé.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">GNS3</span>
+              <span class="tech-tag">IPv4</span>
+              <span class="tech-tag">Routage</span>
+              <span class="tech-tag">Réseau</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 5 : FORMATION ========== -->
+  <section id="formation" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title fade-in">Ma <span>Formation</span></h2>
+
+      <div class="timeline fade-in">
+
+        <!-- Formation 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>2ème année de Licence Professionnelle – Informatique Générale</h3>
+              <span class="timeline-date">2025 – 2026</span>
+            </div>
+            <p class="timeline-school">
+              <i class='bx bx-building-house'></i>
+              École Nationale d'Informatique (ENI)
+            </p>
+            <p>Formation en deuxième année de Licence Professionnelle en Informatique Générale.</p>
+          </div>
+        </div>
+
+        <!-- Formation 2 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>1ère année de Licence Professionnelle – Informatique Générale</h3>
+              <span class="timeline-date">2024 – 2025</span>
+            </div>
+            <p class="timeline-school">
+              <i class='bx bx-building-house'></i>
+              École Nationale d'Informatique (ENI)
+            </p>
+            <p>Formation en première année de Licence Professionnelle en Informatique Générale.</p>
+          </div>
+        </div>
+
+        <!-- Formation 3 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Baccalauréat – Série D</h3>
+              <span class="timeline-date">2023 – 2024</span>
+            </div>
+            <p class="timeline-school">
+              <i class='bx bx-building-house'></i>
+              Lycée Saint-François-Xavier – Fianarantsoa
+            </p>
+            <p>Obtention du Baccalauréat Série D (Sciences).</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 6 : QUALITÉS & LANGUES ========== -->
+  <section id="qualites" class="section">
+    <div class="container">
+      <h2 class="section-title fade-in">Qualités <span>&amp; Langues</span></h2>
+
+      <div class="qualities-languages-grid fade-in">
+
+        <!-- Qualités -->
+        <div class="qualities-block">
+          <h3><i class='bx bx-star'></i> Qualités professionnelles</h3>
+          <ul class="qualities-list">
+            <li><i class='bx bx-check-circle'></i> Esprit d'équipe</li>
+            <li><i class='bx bx-check-circle'></i> Capacité d'apprentissage rapide</li>
+            <li><i class='bx bx-check-circle'></i> Esprit logique et analytique</li>
+            <li><i class='bx bx-check-circle'></i> Rigueur et organisation</li>
+            <li><i class='bx bx-check-circle'></i> Motivation et curiosité</li>
+          </ul>
+
+          <h3 style="margin-top: 2rem;"><i class='bx bx-joystick'></i> Centres d'intérêt</h3>
+          <ul class="qualities-list">
+            <li><i class='bx bx-football'></i> Football</li>
+            <li><i class='bx bx-game'></i> Jeux vidéo</li>
+          </ul>
+        </div>
+
+        <!-- Langues -->
+        <div class="languages-block">
+          <h3><i class='bx bx-globe'></i> Langues</h3>
+          <div class="language-items">
+
+            <div class="language-item">
+              <div class="language-info">
+                <span class="language-name">Malagasy</span>
+                <span class="language-level level-native">Langue maternelle</span>
+              </div>
+              <div class="language-bar">
+                <div class="language-fill" style="width: 100%;"></div>
+              </div>
+            </div>
+
+            <div class="language-item">
+              <div class="language-info">
+                <span class="language-name">Français</span>
+                <span class="language-level level-fluent">Courant</span>
+              </div>
+              <div class="language-bar">
+                <div class="language-fill" style="width: 85%;"></div>
+              </div>
+            </div>
+
+            <div class="language-item">
+              <div class="language-info">
+                <span class="language-name">Anglais</span>
+                <span class="language-level level-intermediate">Intermédiaire</span>
+              </div>
+              <div class="language-bar">
+                <div class="language-fill" style="width: 50%;"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 7 : CONTACT ========== -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title fade-in">Me <span>Contacter</span></h2>
+      <p class="section-subtitle fade-in">Disponible pour un stage – N'hésitez pas à me contacter</p>
+
+      <div class="contact-grid fade-in">
+
+        <!-- Infos de contact -->
+        <div class="contact-info">
+
+          <div class="contact-card">
+            <i class='bx bx-phone'></i>
+            <div>
+              <span class="contact-label">Téléphone</span>
+              <a href="tel:+261343038630">+261 34 30 386 30</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <i class='bx bx-envelope'></i>
+            <div>
+              <span class="contact-label">E-mail</span>
+              <a href="mailto:joelsonfred482@gmail.com">joelsonfred482@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <i class='bx bx-map-pin'></i>
+            <div>
+              <span class="contact-label">Localisation</span>
+              <span>Isada – Fianarantsoa, Madagascar</span>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <i class='bx bxl-github'></i>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/Joelson4" target="_blank" rel="noopener">github.com/Joelson4</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <i class='bx bxl-linkedin'></i>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <!-- REMPLACER : ajoutez votre URL LinkedIn complète à la place de # -->
+              <a href="https://www.linkedin.com/in/joelson-fréderic-rafanomezantsoa-53b726426?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener"> Voir mon profil LinkedIn</a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Formulaire de contact (mailto) -->
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="name">Votre nom</label>
+            <input type="text" id="name" name="name" placeholder="Jean Dupont" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Votre e-mail</label>
+            <input type="email" id="email" name="email" placeholder="jean@exemple.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Objet</label>
+            <input type="text" id="subject" name="subject" placeholder="Proposition de stage" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class='bx bx-send'></i> Envoyer le message
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Joelson Frédéric RAFANOMEZANTSOA. Tous droits réservés.</p>
+      <div class="footer-social">
+        <!-- REMPLACER : ajoutez votre URL LinkedIn complète -->
+        <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+        <a href="https://github.com/Joelson4" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+        <a href="mailto:joelsonfred482@gmail.com" aria-label="E-mail"><i class='bx bx-envelope'></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bouton retour en haut -->
+  <button id="back-to-top" aria-label="Retour en haut" title="Retour en haut">
+    <i class='bx bx-chevron-up'></i>
+  </button>
+
+  <!-- Agrandissement des images des projets -->
+<div id="imageModal" class="image-modal" aria-hidden="true">
+  <button
+    id="closeImageModal"
+    class="image-modal-close"
+    type="button"
+    aria-label="Fermer l’image"
+  >
+    &times;
+  </button>
+
+  <img id="largeProjectImage" src="" alt="">
+</div>
+
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
